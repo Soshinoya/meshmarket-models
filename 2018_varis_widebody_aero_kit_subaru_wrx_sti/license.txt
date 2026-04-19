@@ -1,0 +1,11 @@
+Model Information:
+* title:	2018 Varis Widebody Aero Kit Subaru WRX STi
+* source:	https://sketchfab.com/3d-models/2018-varis-widebody-aero-kit-subaru-wrx-sti-3809d70074ea4399b25c0c824140a568
+* author:	Ddiaz Design (https://sketchfab.com/ddiaz-design)
+
+Model License:
+* license type:	CC-BY-NC-SA-4.0 (http://creativecommons.org/licenses/by-nc-sa/4.0/)
+* requirements:	Author must be credited. No commercial use. Modified versions must have the same license.
+
+If you use this 3D model in your project be sure to copy paste this credit wherever you share it:
+This work is based on "2018 Varis Widebody Aero Kit Subaru WRX STi" (https://sketchfab.com/3d-models/2018-varis-widebody-aero-kit-subaru-wrx-sti-3809d70074ea4399b25c0c824140a568) by Ddiaz Design (https://sketchfab.com/ddiaz-design) licensed under CC-BY-NC-SA-4.0 (http://creativecommons.org/licenses/by-nc-sa/4.0/)

@@ -1,0 +1,11 @@
+Model Information:
+* title:	Dassault Aviation Rafale M Model
+* source:	https://sketchfab.com/3d-models/dassault-aviation-rafale-m-model-c5f3232de6c04ccbbff5eefaf5a32d57
+* author:	3DSCANFR (sdrn) (https://sketchfab.com/3DSCANFR)
+
+Model License:
+* license type:	CC-BY-4.0 (http://creativecommons.org/licenses/by/4.0/)
+* requirements:	Author must be credited. Commercial use is allowed.
+
+If you use this 3D model in your project be sure to copy paste this credit wherever you share it:
+This work is based on "Dassault Aviation Rafale M Model" (https://sketchfab.com/3d-models/dassault-aviation-rafale-m-model-c5f3232de6c04ccbbff5eefaf5a32d57) by 3DSCANFR (sdrn) (https://sketchfab.com/3DSCANFR) licensed under CC-BY-4.0 (http://creativecommons.org/licenses/by/4.0/)

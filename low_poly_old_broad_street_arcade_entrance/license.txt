@@ -1,0 +1,8 @@
+Model Information:
+* title:	Low Poly "Old Broad Street Arcade Entrance"
+* source:	https://sketchfab.com/3d-models/low-poly-old-broad-street-arcade-entrance-db308be9c997499bad9e55bd608ad1b2
+* author:	abhayexe (https://sketchfab.com/abhayexe)
+
+Model License:
+* license type:	SKETCHFAB Standard (https://sketchfab.com/licenses)
+* requirements:	Under basic restrictions, use worldwide, on all types of media, commercially or not, and in all types of derivative works

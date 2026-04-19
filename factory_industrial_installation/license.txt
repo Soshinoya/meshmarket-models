@@ -1,0 +1,11 @@
+Model Information:
+* title:	Factory, industrial installation
+* source:	https://sketchfab.com/3d-models/factory-industrial-installation-75d740943eee423c859e043a047ecfae
+* author:	Metazeon (https://sketchfab.com/Metazeon)
+
+Model License:
+* license type:	CC-BY-4.0 (http://creativecommons.org/licenses/by/4.0/)
+* requirements:	Author must be credited. Commercial use is allowed.
+
+If you use this 3D model in your project be sure to copy paste this credit wherever you share it:
+This work is based on "Factory, industrial installation" (https://sketchfab.com/3d-models/factory-industrial-installation-75d740943eee423c859e043a047ecfae) by Metazeon (https://sketchfab.com/Metazeon) licensed under CC-BY-4.0 (http://creativecommons.org/licenses/by/4.0/)

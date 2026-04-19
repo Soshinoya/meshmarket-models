@@ -1,0 +1,11 @@
+Model Information:
+* title:	Dassault Falcon 50
+* source:	https://sketchfab.com/3d-models/dassault-falcon-50-9b076e33e90a4e73a8039778b5020542
+* author:	Civorsky (https://sketchfab.com/civorsky)
+
+Model License:
+* license type:	CC-BY-NC-4.0 (http://creativecommons.org/licenses/by-nc/4.0/)
+* requirements:	Author must be credited. No commercial use.
+
+If you use this 3D model in your project be sure to copy paste this credit wherever you share it:
+This work is based on "Dassault Falcon 50" (https://sketchfab.com/3d-models/dassault-falcon-50-9b076e33e90a4e73a8039778b5020542) by Civorsky (https://sketchfab.com/civorsky) licensed under CC-BY-NC-4.0 (http://creativecommons.org/licenses/by-nc/4.0/)

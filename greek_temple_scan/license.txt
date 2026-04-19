@@ -1,0 +1,8 @@
+Model Information:
+* title:	Greek Temple Scan
+* source:	https://sketchfab.com/3d-models/greek-temple-scan-153f834227ba47f48fe7b85ed9899082
+* author:	golukumar (https://sketchfab.com/mortalityrexotable)
+
+Model License:
+* license type:	SKETCHFAB Standard (https://sketchfab.com/licenses)
+* requirements:	Under basic restrictions, use worldwide, on all types of media, commercially or not, and in all types of derivative works

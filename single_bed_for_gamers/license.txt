@@ -1,0 +1,11 @@
+Model Information:
+* title:	Single Bed for Gamers
+* source:	https://sketchfab.com/3d-models/single-bed-for-gamers-fb6d7a5c44144aaf849f20ec4193445c
+* author:	Red Kaiser (https://sketchfab.com/redkaiser555)
+
+Model License:
+* license type:	CC-BY-NC-4.0 (http://creativecommons.org/licenses/by-nc/4.0/)
+* requirements:	Author must be credited. No commercial use.
+
+If you use this 3D model in your project be sure to copy paste this credit wherever you share it:
+This work is based on "Single Bed for Gamers" (https://sketchfab.com/3d-models/single-bed-for-gamers-fb6d7a5c44144aaf849f20ec4193445c) by Red Kaiser (https://sketchfab.com/redkaiser555) licensed under CC-BY-NC-4.0 (http://creativecommons.org/licenses/by-nc/4.0/)

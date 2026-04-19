@@ -1,0 +1,11 @@
+Model Information:
+* title:	F-16C BLOCK 52
+* source:	https://sketchfab.com/3d-models/f-16c-block-52-633481ba6654464c98f492c1138b5ba3
+* author:	MartusMartus7878 (https://sketchfab.com/MartusMartus7878)
+
+Model License:
+* license type:	CC-BY-4.0 (http://creativecommons.org/licenses/by/4.0/)
+* requirements:	Author must be credited. Commercial use is allowed.
+
+If you use this 3D model in your project be sure to copy paste this credit wherever you share it:
+This work is based on "F-16C BLOCK 52" (https://sketchfab.com/3d-models/f-16c-block-52-633481ba6654464c98f492c1138b5ba3) by MartusMartus7878 (https://sketchfab.com/MartusMartus7878) licensed under CC-BY-4.0 (http://creativecommons.org/licenses/by/4.0/)

@@ -1,0 +1,11 @@
+Model Information:
+* title:	2011 BMW E92 M3 GTS
+* source:	https://sketchfab.com/3d-models/2011-bmw-e92-m3-gts-ba0c261ab55649f5a8ec1572700ae0e3
+* author:	Ddiaz Design (https://sketchfab.com/ddiaz-design)
+
+Model License:
+* license type:	CC-BY-NC-SA-4.0 (http://creativecommons.org/licenses/by-nc-sa/4.0/)
+* requirements:	Author must be credited. No commercial use. Modified versions must have the same license.
+
+If you use this 3D model in your project be sure to copy paste this credit wherever you share it:
+This work is based on "2011 BMW E92 M3 GTS" (https://sketchfab.com/3d-models/2011-bmw-e92-m3-gts-ba0c261ab55649f5a8ec1572700ae0e3) by Ddiaz Design (https://sketchfab.com/ddiaz-design) licensed under CC-BY-NC-SA-4.0 (http://creativecommons.org/licenses/by-nc-sa/4.0/)
